@@ -1,6 +1,6 @@
 Welcome to the rust-sgx-sdk wiki!
 
-Please <a href="mailto:rustsgx@gmail.com?subject=Wiki page needed: ">send me an email</a> if you'd like to see other topics. We'll add it as soon as possible!
+Please [send me an email](mailto:rustsgx@gmail.com?subject=Wiki%20page%20needed:) if you'd like to see other topics. We'll add it as soon as possible!
 
 Current wiki pages:
 
