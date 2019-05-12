@@ -34,7 +34,7 @@ This could boost enclaves on some platforms (not effective on my 9900K).
 Set an environment variable as
 
 ```bash
-export RUSTFLAGS="-C target-cpu=native
+export RUSTFLAGS="-C target-cpu=native"
 ```
 
 Or create a `.cargo/config` which covers your project as:
