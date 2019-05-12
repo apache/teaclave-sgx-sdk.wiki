@@ -12,6 +12,7 @@ This is my personal setup and contains some IP/path/usernames. Please tweak them
 
 * Visual Code Insider installed on your machine. OS is flexible.
 * Remote Linux supports Intel SGX, with SSH service started.
+* `rustup`, Intel SGX driver/PSW/SDKs are correctly installed. `hello-rust` code sample works.
 * Remote Linux **could** be the same machine. Just ignore the `vscode-ssh` plugin mentioned in this wiki page and you'll be fine.
 
 My personal setup is:
