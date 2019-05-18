@@ -20,7 +20,7 @@ My personal setup is:
 * Remote desktop PC running Ubuntu Linux 18.04. Intel SGX v2.5.
 
 # Known bugs
-* `sgx-gdb` throws Python exception on `gdb` > 7.12 on every ocall. As of 05-12-2019, `sgx-gdb` cannot support gdb 8.
+* `sgx-gdb` throws Python exception on `gdb` > 7.12 on some platforms, such as mine. But native sgx-gdb may not throw that error. Don't have a solution for VSCode yet. YMMV.
 
 # Steps
 
