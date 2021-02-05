@@ -4,6 +4,8 @@ Please [send me an email](mailto:rustsgx@gmail.com?subject=Wiki%20page%20needed:
 
 Current wiki pages:
 
+* [Public Cloud for Rust SGX-Development](https://github.com/apache/incubator-teaclave-sgx-sdk/wiki/Public-Cloud-for-Rust-SGX-Development)
+
 * [Everything about CVE-2020-5499](https://github.com/apache/incubator-mesatee-sgx/wiki/Everything-about-CVE---2020---5499)
 
 * [Mitigation of Intel SA 00219 in Rust SGX](https://github.com/apache/incubator-mesatee-sgx/wiki/Mitigation-of-Intel-SA-00219-in-Rust-SGX)
